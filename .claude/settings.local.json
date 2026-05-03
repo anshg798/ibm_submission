@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Code\\\\Hackathons\\\\mcpforge\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"C:\\\\Code\\\\Hackathons\\\\mcpforge\"\\)\\) { Write-Host \"Directory does not exist\" })",
+      "PowerShell(New-Item *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3001/health)",
+      "Bash(kill %1)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
